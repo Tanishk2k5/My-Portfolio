@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfolio of Tanishk Chaturvedi - Data Analyst & Full-Stack Web Developer">
+    <title>Tanishk Chaturvedi | Portfolio</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Nunito:wght@300;400;600;700&family=Quicksand:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <!-- Optional: FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <!-- Custom Cursor Elements -->
+    <div class="cursor-dot"></div>
+    <div class="cursor-outline"></div>
+
+    <!-- Audio Toggle -->
+    <button id="audio-toggle" class="audio-toggle" aria-label="Toggle Audio">
+        <i class="fas fa-volume-mute"></i> <span>Enable Sound</span>
+    </button>
+
+    <header id="masthead">
+        <nav>
+            <h1><span class="gradient-text">Tanishk</span> Chaturvedi</h1>
+            <div class="menu-toggle" id="menu-toggle"><i class="fas fa-bars"></i></div>
+            <ul id="nav-list">
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#experience">Impact</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Home / Hero Section -->
+        <section id="home" class="hero reveal active">
+            <h2>Data Analyst <span class="highlight">&</span> Full-Stack Web Developer</h2>
+            <p>Transforming complex datasets into actionable insights and building scalable, beautiful web solutions.
+            </p>
+            <div class="hero-buttons">
+                <a href="#projects" class="btn btn-primary">View Projects</a>
+                <a href="#contact" class="btn btn-outline">Contact Me</a>
+            </div>
+
+            <div class="scroll-indicator">
+                <a href="#about"><i class="fas fa-chevron-down"></i></a>
+            </div>
+        </section>
+        <!-- Background decorative elements -->
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+
+        <section id="about" role="region" aria-labelledby="about-heading" class="reveal">
+            <h2 id="about-heading">About Me</h2>
+            <div class="about-content">
+                <div class="about-text glass-card">
+                    <p>
+                        I am a Data-driven Data Analyst and Full-Stack Web Developer with expertise in
+                        data visualization, analytics dashboards, and modern web applications.
+                        I specialize in turning complex datasets into actionable insights while
+                        building scalable digital platforms.
+                    </p>
+                    <p class="mt-4">
+                        My passion lies at the intersection of aesthetic design and robust data modeling, allowing me to
+                        create intuitive, performant user experiences powered by smart backends.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <section id="skills" role="region" aria-labelledby="skills-heading">
+            <h2 id="skills-heading" class="reveal">Technical Skills</h2>
+
+            <div class="skills-container">
+
+                <div class="skill-box glass-card reveal delay-1">
+                    <div class="skill-icon"><i class="fas fa-chart-pie"></i></div>
+                    <h3>Data Analytics</h3>
+                    <div class="skill-bars">
+                        <div class="skill-bar">
+                            <span class="skill-name">SQL</span>
+                            <div class="bar-bg">
+                                <div class="bar-fill" style="width: 90%;"></div>
+                            </div>
+                        </div>
+                        <div class="skill-bar">
+                            <span class="skill-name">Power BI & Tableau</span>
+                            <div class="bar-bg">
+                                <div class="bar-fill" style="width: 85%;"></div>
+                            </div>
+                        </div>
+                        <div class="skill-bar">
+                            <span class="skill-name">Advanced Excel</span>
+                            <div class="bar-bg">
+                                <div class="bar-fill" style="width: 95%;"></div>
+                            </div>
+                        </div>
+                        <div class="skill-bar">
+                            <span class="skill-name">Google Analytics</span>
+                            <div class="bar-bg">
+                                <div class="bar-fill" style="width: 80%;"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skill-box glass-card reveal delay-2">
+                    <div class="skill-icon"><i class="fas fa-code"></i></div>
+                    <h3>Web Development</h3>
+                    <div class="skill-bars">
+                        <div class="skill-bar">
+                            <span class="skill-name">HTML5 / CSS3</span>
+                            <div class="bar-bg">
+                                <div class="bar-fill" style="width: 90%;"></div>
+                            </div>
+                        </div>
+                        <div class="skill-bar">
+                            <span class="skill-name">JavaScript & DOM</span>
+                            <div class="bar-bg">
+                                <div class="bar-fill" style="width: 85%;"></div>
+                            </div>
+                        </div>
+                        <div class="skill-bar">
+                            <span class="skill-name">Node.js</span>
+                            <div class="bar-bg">
+                                <div class="bar-fill" style="width: 75%;"></div>
+                            </div>
+                        </div>
+                        <div class="skill-bar">
+                            <span class="skill-name">Git & GitHub</span>
+                            <div class="bar-bg">
+                                <div class="bar-fill" style="width: 80%;"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skill-box glass-card reveal delay-3">
+                    <div class="skill-icon"><i class="fas fa-briefcase"></i></div>
+                    <h3>Specializations</h3>
+                    <div class="tags">
+                        <span class="tag">E-commerce Analytics</span>
+                        <span class="tag">Financial Data</span>
+                        <span class="tag">Inventory Management</span>
+                        <span class="tag">Data Visualization</span>
+                        <span class="tag">Dashboard Design</span>
+                        <span class="tag">UI/UX Principles</span>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <section id="projects" role="region" aria-labelledby="projects-heading">
+
+            <h2 id="projects-heading" class="reveal">Featured Projects</h2>
+
+            <div class="projects-grid">
+                <div class="project glass-card reveal delay-1">
+                    <div class="project-content">
+                        <h3>DERMA DEFYN</h3>
+                        <p class="subtitle">AI Skin Analysis Platform</p>
+                        <p>
+                            AI-powered dermatology platform that analyzes skin conditions and provides
+                            skincare insights using image-based analysis.
+                        </p>
+                        <div class="project-tags">
+                            <span class="ptag">AI</span> <span class="ptag">Computer Vision</span> <span
+                                class="ptag">Web App</span>
+                        </div>
+                        <a href="https://github.com/Tanishk2k5/DERMA_DEFYN-final" target="_blank"
+                            class="project-link">View Repository <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+
+                <div class="project glass-card reveal delay-2">
+                    <div class="project-content">
+                        <h3>Beauty Parlor AI</h3>
+                        <p class="subtitle">Smart Beauty Consultation</p>
+                        <p>
+                            AI-based consultation system that provides personalized beauty service
+                            recommendations for customers based on their features.
+                        </p>
+                        <div class="project-tags">
+                            <span class="ptag">Recommendation Engine</span> <span class="ptag">Data Mining</span>
+                        </div>
+                        <a href="https://github.com/Tanishk2k5/Beauty-Parlor-Ai" target="_blank"
+                            class="project-link">View Repository <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+
+                <div class="project glass-card reveal delay-3">
+                    <div class="project-content">
+                        <h3>Call Centre Analytics</h3>
+                        <p class="subtitle">Operational Dashboard</p>
+                        <p>
+                            Power BI dashboard analyzing 5,000+ calls to evaluate agent performance,
+                            issue categories, and operational efficiency.
+                        </p>
+                        <div class="project-tags">
+                            <span class="ptag">Power BI</span> <span class="ptag">Data Cleaning</span> <span
+                                class="ptag">KPIs</span>
+                        </div>
+                        <a href="https://drive.google.com/drive/folders/1PdJ7Hd5ZACKwaaMBOeNsz_k8akWNGkMJ"
+                            target="_blank" class="project-link">View Project Files <i
+                                class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+
+                <div class="project glass-card reveal delay-4">
+                    <div class="project-content">
+                        <h3>Airbnb Analysis</h3>
+                        <p class="subtitle">Market Insights Dashboard</p>
+                        <p>
+                            Interactive Power BI dashboard analyzing booking trends, demand patterns,
+                            and revenue insights in the Airbnb marketplace.
+                        </p>
+                        <div class="project-tags">
+                            <span class="ptag">Data Modeling</span> <span class="ptag">Visualization</span>
+                        </div>
+                        <a href="https://drive.google.com/drive/folders/1PdJ7Hd5ZACKwaaMBOeNsz_k8akWNGkMJ"
+                            target="_blank" class="project-link">View Project Files <i
+                                class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+
+        </section>
+
+        <section id="experience" role="region" aria-labelledby="experience-heading">
+
+            <h2 id="experience-heading" class="reveal">Professional Impact</h2>
+
+            <div class="timeline">
+                <div class="timeline-item reveal delay-1">
+                    <div class="timeline-dot"></div>
+                    <div class="impact glass-card">
+                        <div class="impact-icon"><i class="fas fa-chart-line"></i></div>
+                        <div class="impact-text">
+                            <h3>Revenue Optimization</h3>
+                            <p>
+                                Improved sales performance for 20+ Amazon sellers using data-driven
+                                inventory and pricing analysis resulting in a <strong>15% average revenue
+                                    boost</strong>.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="timeline-item reveal delay-2">
+                    <div class="timeline-dot"></div>
+                    <div class="impact glass-card">
+                        <div class="impact-icon"><i class="fas fa-cogs"></i></div>
+                        <div class="impact-text">
+                            <h3>Automated Reporting</h3>
+                            <p>
+                                Developed dashboards in Power BI and Tableau to automate reporting and
+                                improve decision-making efficiency, reducing reporting time by over 40%.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="timeline-item reveal delay-3">
+                    <div class="timeline-dot"></div>
+                    <div class="impact glass-card">
+                        <div class="impact-icon"><i class="fas fa-boxes"></i></div>
+                        <div class="impact-text">
+                            <h3>Operational Process Improvement</h3>
+                            <p>
+                                Conducted warehouse audits and reimbursement tracking to help businesses
+                                recover financial losses and optimize inventory management workflows.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </section>
+
+        <section id="contact" role="region" aria-labelledby="contact-heading" class="reveal">
+
+            <h2 id="contact-heading">Get In Touch</h2>
+            <p class="contact-desc">Open to roles in Data Analytics and Full-Stack Development. Let's build something
+                amazing together.</p>
+
+            <div class="contact-cards">
+                <a href="mailto:chaturveditanishk@gmail.com" class="contact-card glass-card">
+                    <div class="icon-wrap"><i class="fas fa-envelope"></i></div>
+                    <h4>Email</h4>
+                    <p>chaturveditanishk@gmail.com</p>
+                </a>
+
+                <div class="contact-card glass-card">
+                    <div class="icon-wrap"><i class="fas fa-phone-alt"></i></div>
+                    <h4>Phone</h4>
+                    <p>+91 9871154563</p>
+                </div>
+
+                <div class="contact-card glass-card">
+                    <div class="icon-wrap"><i class="fas fa-map-marker-alt"></i></div>
+                    <h4>Location</h4>
+                    <p>Delhi, India</p>
+                </div>
+
+                <a href="https://github.com/Tanishk2k5" target="_blank" class="contact-card glass-card">
+                    <div class="icon-wrap"><i class="fab fa-github"></i></div>
+                    <h4>GitHub</h4>
+                    <p>github.com/Tanishk2k5</p>
+                </a>
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <p>© 2026 Tanishk Chaturvedi. Crafted with precision & data.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
